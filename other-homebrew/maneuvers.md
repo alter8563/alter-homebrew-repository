@@ -20,7 +20,7 @@ If you hit another creature with a weapon attack, you can spend 1 maneuver point
 
 <h4>Dodge Roll</h4>
 
-If another creature that you can see misses you with an attack roll, you can spend 1 maneuver point with your reaction to perform this maneuver. You move up to your movement speed, without provoking opportunity attacks.
+If another creature that you can see misses you with an attack, you can spend 1 maneuver point with your reaction to perform this maneuver. You move up to your movement speed, without provoking opportunity attacks.
 
 <h4>Field Assessment</h4>
 
@@ -28,11 +28,11 @@ If you make an initiative roll, you can spend 1 maneuver point with your reactio
 
 <h4>Parry</h4>
 
-If another creature that you can see targets you for an attack roll, you can spend 1 maneuver point with your reaction to perform this maneuver. You add 1d8 to your AC for that attack roll.
+If another creature that you can see targets you for an attack, you can spend 1 maneuver point with your reaction to perform this maneuver. You add 1d8 to your AC for that attack.
 
 <h4>Protect</h4>
 
-If another creature that you can see targets a different creature that you can see within your reach for an attack roll, you can spend 1 maneuver point with your reaction to perform this maneuver. You force that attack roll to be made on you instead.
+If another creature that you can see targets a different creature that you can see within your reach for an attack, you can spend 1 maneuver point with your reaction to perform this maneuver. You force that attack to be made on you instead.
 
 <h4>Pushing Attack</h4>
 
@@ -40,11 +40,11 @@ If you hit another creature with a weapon attack, you can spend 1 maneuver point
 
 <h4>Redirect</h4>
 
-If another creature that you can see misses you with an attack roll, you can spend 1 maneuver point with your reaction to perform this maneuver. You have that creature reroll their attack roll for a new attack roll on a different creature that you can see within 5 feet of you.
+If another creature that you can see misses you with an attack, you can spend 1 maneuver point with your reaction to perform this maneuver. You have that creature reroll their attack for a new attack on a different creature that you can see within 5 feet of you.
 
 <h4>Riposte</h4>
 
-If another creature that you can see within the range of your unarmed strike or your weapon misses you with an attack roll, you can spend 1 maneuver point with your reaction to perform this maneuver. You make a weapon attack on that creature.
+If another creature that you can see within the range of your unarmed strike or your weapon misses you with an attack, you can spend 1 maneuver point with your reaction to perform this maneuver. You make a weapon attack on that creature.
 
 <h4>Taunting Prod</h4>
 
@@ -66,7 +66,7 @@ You can spend 2 maneuver points with your bonus action to perform this maneuver.
 
 <h4>Charging Impact</h4>
 
-You can spend 2 maneuver points with your action to perform this maneuver. You move up to your movement speed, and then you can make a melee weapon attack on another creature that you can see within the melee range of your unarmed strike or your melee weapon.
+You can spend 2 maneuver points with your action to perform this maneuver. You move up to your movement speed. And during that movement, you can make a melee weapon attack on another creature that you can see who enters the melee range of your unarmed strike or your melee weapon. You can only make one melee weapon attack during that movement though.
 
 <h4>Clever Aptitude</h4>
 
@@ -116,7 +116,7 @@ If you hit another creature with a weapon attack, you can spend 3 maneuver point
 
 <h4>Emergency Getaway</h4>
 
-If another creature that you can see hits you with an attack roll, you can spend 3 maneuver points with your reaction to perform this maneuver. You move up to your movement speed, without provoking opportunity attacks.
+If another creature that you can see hits you with an attack, you can spend 3 maneuver points with your reaction to perform this maneuver. You move up to your movement speed, without provoking opportunity attacks.
 
 <h4>Goading Taunt</h4>
 
@@ -132,7 +132,7 @@ You can spend 3 maneuver points with your bonus action to perform this maneuver.
 
 <h4>Retaliate</h4>
 
-If another creature that you can see within the range of your unarmed strike or your weapon hits you with an attack roll, you can spend 3 maneuver points with your reaction to perform this maneuver. You make a weapon attack on that creature.
+If another creature that you can see within the range of your unarmed strike or your weapon hits you with an attack, you can spend 3 maneuver points with your reaction to perform this maneuver. You make a weapon attack on that creature.
 
 <h4>Steel Wind Impact</h4>
 

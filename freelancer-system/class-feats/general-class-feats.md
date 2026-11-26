@@ -114,7 +114,7 @@ Now if you roll for making a creature regain hit points, you can treat any resul
 
 <i>Prerequisites: 1st Level</i>
 
-You can now use your action to make a creature within your reach regain a number of hit points equal to 2d8 + your Intelligence modifier, your Wisdom modifier, or your Charisma modifier (your choice when you get this class feat).
+You can now use your action to make a creature that you can see within your reach regain a number of hit points equal to 2d8 + your Intelligence modifier, your Wisdom modifier, or your Charisma modifier (your choice when you get this class feat).
 
 You can use this feature a number of times equal to your proficiency bonus, and you regain all of your expended uses when you finish a long rest.
 
@@ -160,7 +160,7 @@ You also no longer have disadvantage on ranged attack rolls made with crossbows 
 
 When you get this class feat, you choose one of the following damage types: acid, cold, fire, force, lightning, necrotic, poison, psychic, radiant, or thunder.
 
-Now if you hit with an unarmed strike, you can inflict the chosen damage type instead of bludgeoning damage with that attack.
+Now if you hit anything with an unarmed strike, you can inflict the chosen damage type instead of bludgeoning damage with that attack.
 
 <i>Restrictions: You must not have [Cleansing Touch] or [Sharpened Blow]. And if you are using the Custom Race option, you must not have [Elemental Blow].</i>
 
@@ -206,7 +206,7 @@ Any damage that you inflict now ignores the resistance that other creatures have
 
 When you get this class feat, you choose one of the following damage types: acid, cold, fire, force, lightning, necrotic, poison, psychic, radiant, or thunder.
 
-Now if you make a weapon attack, you can expend a spell slot of a level no higher than 5th to infuse that weapon attack with elemental power. And if that weapon attack hits, you inflict extra damage of the chosen damage type.
+Now if you make a weapon attack, you can expend a spell slot to infuse that weapon attack with elemental power. And if that weapon attack hits, you inflict extra damage of the chosen damage type.
 
 This extra damage is equal to 2d8 + 1d8 per level of the expended spell slot above 1st.
 
@@ -528,7 +528,7 @@ Your unarmed strikes now inflict 1d12 bludgeoning damage instead of 1d10 bludgeo
 
 <i>Prerequisites: 1st Level, Spellcasting I/Pact Spellcasting I, Proficiency With One Type Of Weapon/Monastic Arts I</i>
 
-Now if you make a weapon attack, you can expend a spell slot of a level no higher than 5th to infuse that weapon attack with natural power. And if that weapon attack hits, you inflict extra damage.
+Now if you make a weapon attack, you can expend a spell slot to infuse that weapon attack with natural power. And if that weapon attack hits, you inflict extra damage.
 
 This extra damage is equal to 2d4 + 1d4 per level of the expended spell slot above 1st.
 
@@ -650,7 +650,7 @@ That spectral hand is also now capable of carrying no more than 40 pounds instea
 
 <i>Prerequisites: 1st Level</i>
 
-Now if you hit with an unarmed strike, you can inflict piercing damage or slashing damage instead of bludgeoning damage with that attack.
+Now if you hit anything with an unarmed strike, you can inflict piercing damage or slashing damage instead of bludgeoning damage with that attack.
 
 <i>Restrictions: You must not have [Cleansing Touch] or [Destructive Blow]. And if you are using the Custom Race option, you must not have [Natural Blow].</i>
 

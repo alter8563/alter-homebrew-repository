@@ -106,7 +106,7 @@ If you cast a spell and roll for making creatures receive damage or regain hit p
 
 <h4>Heightened Spell</h4>
 
-If you cast a spell which has any number of creatures make a saving throw, you can spend 2 sorcery points to give any number of those creatures disadvantage on their first saving throw against that spell.
+If you cast a spell which has any number of creatures make a saving throw, you can spend 2 sorcery points to give any number of those creatures disadvantage on their first saving throw against that spell. But if a creature already had disadvantage on their saving roll, they roll an additional d20, taking the lowest roll between every dice.
 
 <h4>Precise Spell</h4>
 

@@ -62,7 +62,7 @@ You now have blindsight with a range of 10 feet.
 
 <i>Prerequisites: 1st Level, Proficiency With Intimidation</i>
 
-You now have advantage on saving throws against being frightened.
+You now have advantage on saving throws against becoming frightened.
 
 <h4>Cautious -LCF-</h4>
 
@@ -286,7 +286,7 @@ Now if you grapple another creature, you can use your reaction to take the Throw
 
 <i>Prerequisites: 1st Level, Proficiency With Persuasion</i>
 
-You now have advantage on saving throws against being charmed.
+You now have advantage on saving throws against becoming charmed.
 
 <h4>Magical Evaluation -LCF-</h4>
 
@@ -374,7 +374,7 @@ Now while you are traveling for one hour or more, you gain the following benefit
 
 <i>Prerequisites: 22nd Level, Expertise With Intimidation, Brave</i>
 
-You are now immune to being frightened.
+You are now immune to becoming frightened.
 
 <h4>Profoundly Cautious -LCF-</h4>
 
@@ -432,7 +432,7 @@ You now have advantage on saving throws against being forcibly made to drop any 
 
 <i>Prerequisites: 22nd Level, Expertise With Persuasion, Loyal</i>
 
-You are now immune to being charmed.
+You are now immune to becoming charmed.
 
 <h4>Profoundly Menacing -LCF-</h4>
 
@@ -542,7 +542,7 @@ You now always ignore difficult terrain.
 
 <i>Prerequisites: 22nd Level, Expertise With Athletics, Athlete</i>
 
-You now have advantage on saving throws against being paralyzed or stunned.
+You now have advantage on saving throws against becoming paralyzed or stunned.
 
 <h4>Remarkable Dancer -LCF-</h4>
 

@@ -70,7 +70,7 @@ When you get this Planar Resonance Passive Effect, you choose one of the followi
 
 You now have resistance to the chosen damage type.
 
-And if the damage type that you had chosen was poison, you also now have advantage on saving throws against being poisoned.
+And if the damage type that you had chosen was poison, you also now have advantage on saving throws against becoming poisoned.
 
 <i>Restrictions: If you are using the Custom Race option, you must not have [Elemental Resistance].</i>
 

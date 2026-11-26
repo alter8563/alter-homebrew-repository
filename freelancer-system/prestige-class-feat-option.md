@@ -28,25 +28,11 @@ This weapon attack inflicts bludgeoning damage on a hit, and its damage is equal
 
 That tentacle lasts until you dismiss it yourself, fall unconscious, or die.
 
-<h4>Arcane Barrier -PCF-</h4>
+<h4>Castigating Brand -PCF-</h4>
 
-<i>Prerequisites: Creature Type (Any), 5th Level, Spellcasting I/Pact Spellcasting I</i>
+<i>Prerequisites: Creature Type (Any), 22nd Level, Esoteric Rite</i>
 
-Now if you or another creature that you can see within 30 feet of you receives damage, you can use your reaction to decrease that damage by a number equal to 1d8 + your spellcasting ability modifier + your level.
-
-You can use this feature a number of times equal to your proficiency bonus, and you regain all of your expended uses when you finish a long rest.
-
-<i>Restrictions: You must not have [Dark Curse].</i>
-
-<h4>Bountiful Luck -PCF-</h4>
-
-<i>Prerequisites: Creature Type (Any), 5th Level, Proficiency With One Type Of Weapon/Monastic Arts I</i>
-
-Now if you or another creature that you can see within 30 feet of you makes an attack roll, ability check, or saving throw, you can use your reaction to reroll that attack roll, ability check, or saving throw.
-
-You can use this feature a number of times equal to your proficiency bonus, and you regain all of your expended uses when you finish a long rest.
-
-<i>Restrictions: You must not have [Relentless Endurance].</i>
+Now while a creature is cursed due to the effect of your [Dark Curse], you can sense their presence and location, and you can see them normally even while they are invisible.
 
 <h4>Ceaseless Wrath -PCF-</h4>
 
@@ -96,7 +82,7 @@ And now during your first turn of any combat, you have advantage on attack rolls
 
 <h4>Dark Curse -PCF-</h4>
 
-<i>Prerequisites: Creature Type (Any), 5th Level, Spellcasting I/Pact Spellcasting I</i>
+<i>Prerequisites: Creature Type (Any), 5th Level</i>
 
 You can now use your bonus action to place a curse on another creature that you can see within 30 feet of you.
 
@@ -106,7 +92,7 @@ You can only have one creature cursed in this way at a time. This curse lasts fo
 
 You can use this feature a number of times equal to your proficiency bonus, and you regain all of your expended uses when you finish a long rest.
 
-<i>Restrictions: You must not have [Arcane Barrier].</i>
+<i>Restrictions: You must not have [Tiny Form].</i>
 
 <h4>Deadly Hit -PCF-</h4>
 
@@ -140,11 +126,17 @@ On a failure, they are turned by you for 1 minute or until they receive damage. 
 
 You can use this feature a number of times equal to your proficiency bonus, and you regain all of your expended uses when you finish a long rest.
 
+<h4>Diminutive Celerity -PCF-</h4>
+
+<i>Prerequisites: Creature Type (Any), 22nd Level, Minuscule Advance</i>
+
+Now while you are changed due to the effect of [Tiny Form], your walking speed is doubled.
+
 <h4>Divergent Future -PCF-</h4>
 
 <i>Prerequisites: Creature Type (Any), 22nd Level, Convergent Future</i>
 
-Now if you or another creature that you can see within 30 of you makes an attack roll, ability check, or saving throw, you can expend one use of [Convergent Future] with your reaction to make that attack roll, ability check, or saving throw a 5 or a 15.
+Now if you or another creature that you can see within 30 of you makes an attack roll, ability check, or saving throw, you can expend three uses of [Convergent Future] with your reaction to make that attack roll, ability check, or saving throw a 5 or a 15.
 
 <h4>Divine Vision -PCF-</h4>
 
@@ -172,7 +164,7 @@ You also now have immunity to the effects of insanity and madness.
 
 You now have immunity to the damage type that you had chosen for [Elemental Resistance] or [Planar Resonance (Protection)].
 
-And if the damage type that you had chosen for [Elemental Resistance] or [Planar Resonance (Protection)] was poison, you also now have immunity to being poisoned.
+And if the damage type that you had chosen for [Elemental Resistance] or [Planar Resonance (Protection)] was poison, you also now have immunity to becoming poisoned.
 
 <h4>Elemental Onslaught -PCF-</h4>
 
@@ -213,6 +205,12 @@ You can only have one creature marked in this way at a time. This mark lasts for
 You can use this feature a number of times equal to your proficiency bonus, and you regain all of your expended uses when you finish a long rest.
 
 <i>Restrictions: You must not have [Primeval Shape].</i>
+
+<h4>Esoteric Rite -PCF-</h4>
+
+<i>Prerequisites: Creature Type (Any), 9th Level, Dark Curse</i>
+
+Now while a creature is cursed due to the effect of your [Dark Curse], they cannot teleport themselves to a different space, and they cannot transport themselves to a different plane.
 
 <h4>Ethereal Jaunt -PCF-</h4>
 
@@ -426,6 +424,12 @@ Now if this spell would end due to you failing to probe deeper into the mind of 
 
 And now if this spell would end due to another creature overpowering it, you are prevented from attempting to probe deeper into the mind of another creature for 1 minute instead.
 
+<h4>Minuscule Advance -PCF-</h4>
+
+<i>Prerequisites: Creature Type (Any), 9th Level, Tiny Form</i>
+
+Now when you target another creature for an attack, you gain a +2 bonus to your attack roll, provided they are at least two size categories larger than you.
+
 <h4>Natural Flight -PCF-</h4>
 
 <i>Prerequisites: Creature Type (Any Except For Elemental/Ooze/Plant/Undead), 1st Level, Wings</i>
@@ -502,7 +506,7 @@ You can also now telepathically communicate with more than one other creature at
 
 <i>Prerequisites: Creature Type (Any), 22nd Level, Destroy Undead</i>
 
-You can now use your bonus action to use the effect of [Destroy Undead].
+You can now use your bonus action to use the effect of [Destroy Undead], but you can only use the effect of [Destroy Undead] once per turn.
 
 And now if an undead with a CR lower than double your proficiency bonus fails on their saving throw against the effect of your [Destroy Undead], they are then instantly destroyed.
 
@@ -519,18 +523,6 @@ You also gain proficiency with two tools, and then you learn two new standard la
 <i>Prerequisites: Creature Type (Construct), 1st Level, Integrated Armor</i>
 
 Now while you are wearing a suit of armor, you have a +1 bonus to your AC.
-
-<h4>Relentless Endurance -PCF-</h4>
-
-<i>Prerequisites: Creature Type (Any), 5th Level, Proficiency With One Type Of Weapon/Monastic Arts I</i>
-
-Now if you drop to 0 hit points and do not die outright, you can delay yourself from falling unconscious.
-
-You then make your current hit points reset to 1 hit point, and you then make yourself regain a number of hit points equal to 2d8 + your Constitution modifier.
-
-You can use this feature a number of times equal to your proficiency bonus, and you regain all of your expended uses when you finish a long rest.
-
-<i>Restrictions: You must not have [Bountiful Luck].</i>
 
 <h4>Reliable Talent -PCF-</h4>
 
@@ -636,7 +628,7 @@ You can now expend one use of [Enemy Slayer] with your action to sense the prese
 
 <h4>Tiny Form -PCF-</h4>
 
-<i>Prerequisites: Creature Type (Beast/Fey/Humanoid), 5th Level</i>
+<i>Prerequisites: Creature Type (Any), 5th Level</i>
 
 You can now use your action to decrease your size category to tiny, provided you are not already tiny. Now while you are changed in this way, you gain the following benefits:
 
@@ -646,6 +638,8 @@ You can now use your action to decrease your size category to tiny, provided you
 </ul>
 
 This change lasts until you end it yourself, get your size category increased, fall unconscious, or die.
+
+<i>Restrictions: You must not have [Dark Curse].</i>
 
 <h4>Tough -PCF-</h4>
 

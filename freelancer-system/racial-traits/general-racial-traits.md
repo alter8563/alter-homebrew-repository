@@ -12,6 +12,16 @@ On a failure, that creature gains a long-term madness effect.
 
 <i>Restrictions: You must not have [Chronal Vision], [Elemental Resistance], [Heart Of The Land], [Heart Of The Sea], [Heart Of The Sky], [Marvelous Healing], [Sympathetic Mind], or [Umbral Vision]. And if you are using the Freelancer class, you must not have [Planar Resonance (Insanity)].</i>
 
+<h4>Bountiful Luck -8 Points-</h4>
+
+<i>Prerequisites: Creature Type (Any)</i>
+
+Now if you or another creature that you can see within 30 feet of you makes an attack roll, ability check, or saving throw, you can use your reaction to reroll that attack roll, ability check, or saving throw.
+
+You can use this feature a number of times equal to your proficiency bonus, and you regain all of your expended uses when you finish a long rest.
+
+<i>Restrictions: You must be using the Legendary Custom Race option.</i>
+
 <h4>Brutal Aggression -4 Points-</h4>
 
 <i>Prerequisites: Creature Type (Any)</i>
@@ -60,7 +70,7 @@ And now when you gain a level in a class, your hit point maximum is increased by
 
 When you get this racial trait, you choose one of the following damage types: acid, cold, fire, force, lightning, necrotic, poison, psychic, radiant, or thunder.
 
-Now if you hit with an unarmed strike, you can inflict the chosen damage type instead of bludgeoning damage with that attack.
+Now if you hit anything with an unarmed strike, you can inflict the chosen damage type instead of bludgeoning damage with that attack.
 
 <i>Restrictions: You must not have [Healing Touch] or [Natural Blow]. And if you are using the Freelancer class, you must not have [Destructive Blow].</i>
 
@@ -82,7 +92,7 @@ When you get this racial trait, you choose one of the following damage types: ac
 
 You now have resistance to the chosen damage type.
 
-And if the damage type that you had chosen was poison, you also now have advantage on saving throws against being poisoned.
+And if the damage type that you had chosen was poison, you also now have advantage on saving throws against becoming poisoned.
 
 <i>Restrictions: You must not have [Antipathetic Mind], [Chronal Vision], [Heart Of The Land], [Heart Of The Sea], [Heart Of The Sky], [Marvelous Healing], [Sympathetic Mind], or [Umbral Vision]. And if you are using the Freelancer class, you must not have [Planar Resonance (Protection)].</i>
 
@@ -124,7 +134,7 @@ Now if you roll for making a creature regain hit points, you can treat any resul
 
 <i>Prerequisites: Creature Type (Any)</i>
 
-You can now use your action to make a creature within your reach regain a number of hit points equal to 2d8 + your Intelligence modifier, your Wisdom modifier, or your Charisma modifier (your choice when you get this racial trait).
+You can now use your action to make a creature that you can see within your reach regain a number of hit points equal to 2d8 + your Intelligence modifier, your Wisdom modifier, or your Charisma modifier (your choice when you get this racial trait).
 
 You can use this feature a number of times equal to your proficiency bonus, and you regain all of your expended uses when you finish a long rest.
 
@@ -204,7 +214,7 @@ The critical hit threshold for your weapon attacks is now decreased by 1.
 
 <i>Prerequisites: Creature Type (Any)</i>
 
-Now if you hit with an unarmed strike, you can inflict piercing damage or slashing damage instead of bludgeoning damage with that attack.
+Now if you hit anything with an unarmed strike, you can inflict piercing damage or slashing damage instead of bludgeoning damage with that attack.
 
 <i>Restrictions: You must not have [Elemental Blow] or [Healing Touch]. And if you are using the Freelancer class, you must not have [Sharpened Blow].</i>
 
@@ -235,6 +245,18 @@ But if you use this feature while you are unconscious and dying, you gain one le
 And now when you finish a long rest, you regain all of your spent hit dice instead of just half of them.
 
 But now when you finish a long rest during which you slept in a suit of medium armor or a suit of heavy armor, you regain half of your spent hit dice instead of just a quarter of them.
+
+<i>Restrictions: You must be using the Legendary Custom Race option.</i>
+
+<h4>Relentless Endurance -8 Points-</h4>
+
+<i>Prerequisites: Creature Type (Any)</i>
+
+Now if you drop to 0 hit points and do not die outright, you can delay yourself from falling unconscious.
+
+You then make your current hit points reset to 1 hit point, and you then make yourself regain a number of hit points equal to 2d8 + your Constitution modifier.
+
+You can use this feature a number of times equal to your proficiency bonus, and you regain all of your expended uses when you finish a long rest.
 
 <i>Restrictions: You must be using the Legendary Custom Race option.</i>
 
